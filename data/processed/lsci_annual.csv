@@ -1,0 +1,734 @@
+country_name,year,lsci_avg
+Albania,2019,17.155
+Albania,2020,16.3525
+Albania,2021,14.8025
+Albania,2022,12.7875
+Algeria,2019,69.4525
+Algeria,2020,69.39250000000001
+Algeria,2021,64.7
+Algeria,2022,59.85
+American Samoa,2019,26.075
+American Samoa,2020,28.59
+American Samoa,2021,28.33
+American Samoa,2022,28.24
+Angola,2019,68.66499999999999
+Angola,2020,64.475
+Angola,2021,56.0975
+Angola,2022,55.4775
+Anguilla,2019,13.99
+Anguilla,2020,13.99
+Anguilla,2021,13.99
+Antigua and Barbuda,2019,17.855
+Antigua and Barbuda,2020,18.43
+Antigua and Barbuda,2021,18.6075
+Antigua and Barbuda,2022,26.072499999999998
+Argentina,2019,101.47
+Argentina,2020,97.8425
+Argentina,2021,97.6175
+Argentina,2022,99.99000000000001
+Aruba,2019,29.9725
+Aruba,2020,29.572499999999998
+Aruba,2021,27.89
+Aruba,2022,21.1025
+Australia,2019,145.615
+Australia,2020,140.435
+Australia,2021,146.7625
+Australia,2022,149.5575
+Bahamas,2019,79.865
+Bahamas,2020,79.785
+Bahamas,2021,88.805
+Bahamas,2022,79.64750000000001
+Bahrain,2019,34.155
+Bahrain,2020,34.6
+Bahrain,2021,49.2175
+Bahrain,2022,44.8425
+Bangladesh,2019,63.125
+Bangladesh,2020,66.71000000000001
+Bangladesh,2021,77.495
+Bangladesh,2022,82.4775
+Barbados,2019,33.3275
+Barbados,2020,33.2975
+Barbados,2021,33.69
+Barbados,2022,32.9375
+Belgium,2019,371.4425
+Belgium,2020,363.5625
+Belgium,2021,359.4425
+Belgium,2022,351.8325
+Belize,2019,29.655
+Belize,2020,26.372500000000002
+Belize,2021,21.564999999999998
+Belize,2022,17.835
+Benin,2019,58.515
+Benin,2020,61.0775
+Benin,2021,65.485
+Benin,2022,66.7
+Bermuda,2019,7.875
+Bermuda,2020,7.98
+Bermuda,2021,7.98
+Bermuda,2022,7.98
+"Bonaire, Sint Eustatius and Saba",2019,9.87
+"Bonaire, Sint Eustatius and Saba",2020,9.8525
+"Bonaire, Sint Eustatius and Saba",2021,9.79
+"Bonaire, Sint Eustatius and Saba",2022,10.45
+Brazil,2019,117.3
+Brazil,2020,120.0025
+Brazil,2021,119.9875
+Brazil,2022,124.9525
+British Virgin Islands,2019,21.490000000000002
+British Virgin Islands,2020,20.86
+British Virgin Islands,2021,15.285
+British Virgin Islands,2022,8.28
+Brunei Darussalam,2019,22.4275
+Brunei Darussalam,2020,21.622500000000002
+Brunei Darussalam,2021,19.4325
+Brunei Darussalam,2022,22.935
+Bulgaria,2019,24.2275
+Bulgaria,2020,22.93
+Bulgaria,2021,21.740000000000002
+Bulgaria,2022,24.965
+Cabo Verde,2019,19.3975
+Cabo Verde,2020,11.754999999999999
+Cabo Verde,2021,11.635
+Cabo Verde,2022,11.559999999999999
+Cambodia,2019,32.2425
+Cambodia,2020,39.075
+Cambodia,2021,37.28
+Cambodia,2022,35.9225
+Cameroon,2019,59.6575
+Cameroon,2020,61.87
+Cameroon,2021,63.82000000000001
+Cameroon,2022,59.59
+Canada,2019,159.64249999999998
+Canada,2020,160.0275
+Canada,2021,158.0825
+Canada,2022,163.1825
+Cayman Islands,2019,8.79
+Cayman Islands,2020,8.7075
+Cayman Islands,2021,8.46
+Cayman Islands,2022,8.46
+Chile,2019,97.7425
+Chile,2020,91.2375
+Chile,2021,90.8075
+Chile,2022,90.7775
+China,2019,999.7175
+China,2020,1007.0699999999999
+China,2021,1088.79
+China,2022,1144.56
+"China, Hong Kong SAR",2019,444.395
+"China, Hong Kong SAR",2020,429.595
+"China, Hong Kong SAR",2021,432.675
+"China, Hong Kong SAR",2022,406.655
+"China, Taiwan Province of",2019,365.0375
+"China, Taiwan Province of",2020,352.0325
+"China, Taiwan Province of",2021,355.0825
+"China, Taiwan Province of",2022,344.625
+Christmas Island,2019,4.34
+Christmas Island,2020,4.34
+Christmas Island,2021,4.5649999999999995
+Christmas Island,2022,5.24
+Colombia,2019,170.3725
+Colombia,2020,177.73250000000002
+Colombia,2021,178.5575
+Colombia,2022,174.07
+Comoros,2019,18.8275
+Comoros,2020,18.2275
+Comoros,2021,14.9725
+Comoros,2022,11.425
+Congo,2019,69.03999999999999
+Congo,2020,73.34
+Congo,2021,62.81
+Congo,2022,58.765
+Cook Islands,2019,7.73
+Cook Islands,2020,9.5825
+Cook Islands,2021,9.32
+Cook Islands,2022,9.32
+Costa Rica,2019,86.74000000000001
+Costa Rica,2020,92.2575
+Costa Rica,2021,90.6
+Costa Rica,2022,89.855
+Cote d'Ivoire,2019,65.5425
+Cote d'Ivoire,2020,70.0125
+Cote d'Ivoire,2021,69.52000000000001
+Cote d'Ivoire,2022,73.75999999999999
+Croatia,2019,60.2525
+Croatia,2020,61.587500000000006
+Croatia,2021,60.917500000000004
+Croatia,2022,62.932500000000005
+Cuba,2019,29.0325
+Cuba,2020,25.1475
+Cuba,2021,24.7025
+Cuba,2022,26.28
+Curacao,2019,32.082499999999996
+Curacao,2020,29.572499999999998
+Curacao,2021,27.89
+Curacao,2022,28.7325
+Cyprus,2019,55.7775
+Cyprus,2020,54.9875
+Cyprus,2021,49.875
+Cyprus,2022,42.505
+Dem. Rep. of the Congo,2019,23.6
+Dem. Rep. of the Congo,2020,22.15
+Dem. Rep. of the Congo,2021,20.0375
+Dem. Rep. of the Congo,2022,18.84
+Denmark,2019,105.72749999999999
+Denmark,2020,95.86
+Denmark,2021,92.55
+Denmark,2022,89.1125
+Djibouti,2019,75.1275
+Djibouti,2020,74.53999999999999
+Djibouti,2021,74.0325
+Djibouti,2022,73.00750000000001
+Dominica,2019,24.4475
+Dominica,2020,25.37
+Dominica,2021,24.8625
+Dominica,2022,24.025
+Dominican Republic,2019,131.3525
+Dominican Republic,2020,125.42750000000001
+Dominican Republic,2021,124.82249999999999
+Dominican Republic,2022,126.6375
+Ecuador,2019,103.4425
+Ecuador,2020,111.025
+Ecuador,2021,105.07249999999999
+Ecuador,2022,106.835
+Egypt,2019,217.8075
+Egypt,2020,214.445
+Egypt,2021,208.5875
+Egypt,2022,216.18
+El Salvador,2019,32.8725
+El Salvador,2020,25.585
+El Salvador,2021,24.13
+El Salvador,2022,22.6675
+Equatorial Guinea,2019,35.1875
+Equatorial Guinea,2020,35.67
+Equatorial Guinea,2021,36.3075
+Equatorial Guinea,2022,35.457499999999996
+Eritrea,2019,9.41
+Eritrea,2020,9.629999999999999
+Eritrea,2021,7.86
+Eritrea,2022,6.41
+Estonia,2019,36.832499999999996
+Estonia,2020,31.6475
+Estonia,2021,35.832499999999996
+Estonia,2022,32.5475
+Faroe Islands,2019,15.245000000000001
+Faroe Islands,2020,13.432500000000001
+Faroe Islands,2021,17.025
+Faroe Islands,2022,19.85
+Fiji,2019,37.51
+Fiji,2020,37.245000000000005
+Fiji,2021,37.995000000000005
+Fiji,2022,39.760000000000005
+Finland,2019,75.58
+Finland,2020,67.7675
+Finland,2021,69.80250000000001
+Finland,2022,68.6725
+France,2019,284.245
+France,2020,278.45
+France,2021,267.3625
+France,2022,252.52499999999998
+French Guiana,2019,16.765
+French Guiana,2020,16.57
+French Guiana,2021,16.53
+French Guiana,2022,16.5325
+French Polynesia,2019,39.835
+French Polynesia,2020,40.2825
+French Polynesia,2021,41.5375
+French Polynesia,2022,37.8475
+Gabon,2019,40.8075
+Gabon,2020,36.152499999999996
+Gabon,2021,34.292500000000004
+Gabon,2022,34.474999999999994
+Gambia,2019,16.365
+Gambia,2020,15.0575
+Gambia,2021,14.715
+Gambia,2022,13.68
+Georgia,2019,22.4625
+Georgia,2020,19.810000000000002
+Georgia,2021,18.69
+Georgia,2022,19.46
+Germany,2019,354.8125
+Germany,2020,335.98
+Germany,2021,341.105
+Germany,2022,338.245
+Ghana,2019,79.3725
+Ghana,2020,102.39
+Ghana,2021,101.385
+Ghana,2022,94.99
+Gibraltar,2019,5.8675
+Gibraltar,2020,7.166666666666667
+Gibraltar,2021,6.8825
+Gibraltar,2022,7.72
+Greece,2019,182.1225
+Greece,2020,182.505
+Greece,2021,186.42
+Greece,2022,181.065
+Greenland,2019,5.52
+Greenland,2020,8.8925
+Greenland,2021,11.912500000000001
+Greenland,2022,11.64
+Grenada,2019,23.8925
+Grenada,2020,24.8
+Grenada,2021,24.11
+Grenada,2022,21.9
+Guadeloupe,2019,48.12
+Guadeloupe,2020,51.9975
+Guadeloupe,2021,49.58
+Guadeloupe,2022,40.052499999999995
+Guam,2019,22.560000000000002
+Guam,2020,22.939999999999998
+Guam,2021,22.775
+Guam,2022,22.81
+Guatemala,2019,98.0825
+Guatemala,2020,99.22
+Guatemala,2021,107.25
+Guatemala,2022,104.1275
+Guernsey,2021,4.96
+Guernsey,2022,6.1525
+Guinea,2019,34.1975
+Guinea,2020,26.145
+Guinea,2021,21.9425
+Guinea,2022,23.6125
+Guinea-Bissau,2019,11.280000000000001
+Guinea-Bissau,2020,12.2025
+Guinea-Bissau,2021,11.575
+Guinea-Bissau,2022,12.3275
+Guyana,2019,37.65
+Guyana,2020,35.730000000000004
+Guyana,2021,37.599999999999994
+Guyana,2022,33.08
+Haiti,2019,41.0025
+Haiti,2020,37.1175
+Haiti,2021,35.3375
+Haiti,2022,31.665
+Honduras,2019,56.8675
+Honduras,2020,52.0925
+Honduras,2021,53.16
+Honduras,2022,57.22
+Iceland,2019,21.2325
+Iceland,2020,22.0825
+Iceland,2021,23.69
+Iceland,2022,25.83
+India,2019,245.61
+India,2020,251.0625
+India,2021,270.4625
+India,2022,295.2525
+Indonesia,2019,224.905
+Indonesia,2020,208.185
+Indonesia,2021,196.755
+Indonesia,2022,217.0575
+Iran (Islamic Republic of),2019,53.195
+Iran (Islamic Republic of),2020,54.0
+Iran (Islamic Republic of),2021,56.6175
+Iran (Islamic Republic of),2022,61.84
+Iraq,2019,64.025
+Iraq,2020,75.4075
+Iraq,2021,72.8625
+Iraq,2022,65.7
+Ireland,2019,55.9025
+Ireland,2020,57.222500000000004
+Ireland,2021,55.3775
+Ireland,2022,57.3975
+Israel,2019,112.8725
+Israel,2020,116.775
+Israel,2021,119.1075
+Israel,2022,127.07
+Italy,2019,283.02750000000003
+Italy,2020,275.8225
+Italy,2021,269.6675
+Italy,2022,273.18
+Jamaica,2019,98.77
+Jamaica,2020,105.115
+Jamaica,2021,111.33
+Jamaica,2022,108.66
+Japan,2019,412.3625
+Japan,2020,411.32
+Japan,2021,394.1825
+Japan,2022,391.1325
+Jersey,2021,4.96
+Jersey,2022,6.1525
+Jordan,2019,68.52250000000001
+Jordan,2020,69.2875
+Jordan,2021,70.415
+Jordan,2022,69.30250000000001
+Kenya,2019,63.8825
+Kenya,2020,58.3975
+Kenya,2021,58.5
+Kenya,2022,56.0675
+Kiribati,2019,7.5825
+Kiribati,2020,15.475
+Kiribati,2021,15.3525
+Kiribati,2022,16.05
+Kuwait,2019,42.145
+Kuwait,2020,37.495000000000005
+Kuwait,2021,33.302499999999995
+Kuwait,2022,30.9075
+Latvia,2019,33.7025
+Latvia,2020,32.3225
+Latvia,2021,30.9175
+Latvia,2022,33.9925
+Lebanon,2019,96.975
+Lebanon,2020,87.6975
+Lebanon,2021,92.99
+Lebanon,2022,90.305
+Liberia,2019,21.5225
+Liberia,2020,21.322499999999998
+Liberia,2021,16.1525
+Liberia,2022,15.4975
+Libya,2019,55.7525
+Libya,2020,54.54
+Libya,2021,50.96
+Libya,2022,51.7125
+Lithuania,2019,59.905
+Lithuania,2020,47.485
+Lithuania,2021,51.6375
+Lithuania,2022,65.51249999999999
+Madagascar,2019,28.4675
+Madagascar,2020,28.947499999999998
+Madagascar,2021,24.7175
+Madagascar,2022,25.1475
+Malaysia,2019,460.5475
+Malaysia,2020,468.595
+Malaysia,2021,473.3325
+Malaysia,2022,477.815
+Maldives,2019,18.35
+Maldives,2020,18.895
+Maldives,2021,19.4625
+Maldives,2022,23.0025
+Malta,2019,125.9575
+Malta,2020,111.7125
+Malta,2021,125.53
+Malta,2022,117.2025
+Marshall Islands,2019,17.22
+Marshall Islands,2020,23.3275
+Marshall Islands,2021,22.82
+Marshall Islands,2022,21.56
+Martinique,2019,38.09
+Martinique,2020,43.86
+Martinique,2021,45.1325
+Martinique,2022,44.195
+Mauritania,2019,29.822499999999998
+Mauritania,2020,22.55
+Mauritania,2021,25.75
+Mauritania,2022,23.252499999999998
+Mauritius,2019,72.375
+Mauritius,2020,70.52250000000001
+Mauritius,2021,69.15
+Mauritius,2022,59.519999999999996
+Mayotte,2019,18.885
+Mayotte,2020,18.1875
+Mayotte,2021,15.935
+Mayotte,2022,16.0575
+Mexico,2019,171.8125
+Mexico,2020,176.45
+Mexico,2021,174.1275
+Mexico,2022,170.31
+Micronesia (Federated States of),2019,12.83
+Micronesia (Federated States of),2020,14.435
+Micronesia (Federated States of),2021,14.97
+Micronesia (Federated States of),2022,14.97
+Montenegro,2019,12.45
+Montenegro,2020,15.4825
+Montenegro,2021,14.85
+Montenegro,2022,14.48
+Montserrat,2019,13.99
+Montserrat,2020,13.99
+Montserrat,2021,13.99
+Morocco,2019,203.365
+Morocco,2020,210.665
+Morocco,2021,218.7775
+Morocco,2022,229.9975
+Mozambique,2019,39.925
+Mozambique,2020,45.7775
+Mozambique,2021,49.375
+Mozambique,2022,46.195
+Myanmar,2019,37.230000000000004
+Myanmar,2020,38.36
+Myanmar,2021,32.315
+Myanmar,2022,36.245
+Namibia,2019,44.06
+Namibia,2020,38.8225
+Namibia,2021,41.9025
+Namibia,2022,47.3575
+Nauru,2019,4.66
+Nauru,2020,4.546666666666667
+Netherlands (Kingdom of the),2019,414.565
+Netherlands (Kingdom of the),2020,391.0
+Netherlands (Kingdom of the),2021,395.5925
+Netherlands (Kingdom of the),2022,386.14750000000004
+Netherlands Antilles,2019,
+Netherlands Antilles,2020,
+Netherlands Antilles,2021,
+Netherlands Antilles,2022,
+New Caledonia,2019,37.835
+New Caledonia,2020,39.955
+New Caledonia,2021,40.555
+New Caledonia,2022,40.16
+New Zealand,2019,92.9
+New Zealand,2020,90.4125
+New Zealand,2021,95.6875
+New Zealand,2022,100.3825
+Nicaragua,2019,21.35
+Nicaragua,2020,24.805
+Nicaragua,2021,27.67
+Nicaragua,2022,26.8675
+Nigeria,2019,77.7575
+Nigeria,2020,84.7575
+Nigeria,2021,78.4575
+Nigeria,2022,80.91
+Niue,2020,5.76
+Niue,2021,5.76
+Niue,2022,5.76
+Norfolk Island,2019,2.5
+Norfolk Island,2020,2.5
+Norfolk Island,2021,2.5
+Norfolk Island,2022,2.5
+Northern Mariana Islands,2019,16.485
+Northern Mariana Islands,2020,15.7575
+Northern Mariana Islands,2021,15.46
+Northern Mariana Islands,2022,15.14
+Norway,2019,66.1925
+Norway,2020,65.42
+Norway,2021,67.4475
+Norway,2022,64.8925
+Oman,2019,149.54500000000002
+Oman,2020,150.6925
+Oman,2021,145.9425
+Oman,2022,139.79500000000002
+Pakistan,2019,112.015
+Pakistan,2020,120.645
+Pakistan,2021,127.66749999999999
+Pakistan,2022,125.0575
+Palau,2019,8.45
+Palau,2020,7.757499999999999
+Palau,2021,7.39
+Palau,2022,6.88
+Panama,2019,187.5325
+Panama,2020,192.805
+Panama,2021,193.6625
+Panama,2022,197.915
+Papua New Guinea,2019,44.265
+Papua New Guinea,2020,44.5775
+Papua New Guinea,2021,45.52
+Papua New Guinea,2022,45.52
+Paraguay,2019,7.1925
+Paraguay,2020,8.76
+Paraguay,2021,8.76
+Paraguay,2022,8.76
+Peru,2019,120.8425
+Peru,2020,117.3575
+Peru,2021,115.7925
+Peru,2022,114.84
+Philippines,2019,173.78
+Philippines,2020,159.3175
+Philippines,2021,150.60750000000002
+Philippines,2022,152.1275
+Poland,2019,126.7675
+Poland,2020,127.935
+Poland,2021,123.93
+Poland,2022,122.2525
+Portugal,2019,161.3375
+Portugal,2020,152.86
+Portugal,2021,162.3275
+Portugal,2022,171.4475
+Puerto Rico,2019,51.1525
+Puerto Rico,2020,46.995
+Puerto Rico,2021,48.8675
+Puerto Rico,2022,45.405
+Qatar,2019,89.1325
+Qatar,2020,91.455
+Qatar,2021,97.8775
+Qatar,2022,93.99
+Republic of Korea,2019,562.3175
+Republic of Korea,2020,551.835
+Republic of Korea,2021,564.41
+Republic of Korea,2022,591.1949999999999
+Republic of Moldova,2019,3.64
+Republic of Moldova,2020,3.07
+Republic of Moldova,2021,3.07
+Reunion,2019,47.4375
+Reunion,2020,48.394999999999996
+Reunion,2021,47.129999999999995
+Reunion,2022,50.1125
+Romania,2019,60.42
+Romania,2020,59.3775
+Romania,2021,61.1675
+Romania,2022,66.0575
+Russian Federation,2019,192.76999999999998
+Russian Federation,2020,169.4125
+Russian Federation,2021,178.05
+Russian Federation,2022,134.6325
+Saint Kitts and Nevis,2019,25.244999999999997
+Saint Kitts and Nevis,2020,20.86
+Saint Kitts and Nevis,2021,17.1125
+Saint Kitts and Nevis,2022,15.5925
+Saint Lucia,2019,24.125
+Saint Lucia,2020,21.685
+Saint Lucia,2021,21.3425
+Saint Lucia,2022,23.44
+Saint Vincent and the Grenadines,2019,25.4025
+Saint Vincent and the Grenadines,2020,25.740000000000002
+Saint Vincent and the Grenadines,2021,23.64
+Saint Vincent and the Grenadines,2022,20.4725
+Samoa,2019,29.3375
+Samoa,2020,30.985
+Samoa,2021,32.505
+Samoa,2022,32.42
+Sao Tome and Principe,2019,16.1525
+Sao Tome and Principe,2020,12.77
+Sao Tome and Principe,2021,11.8775
+Sao Tome and Principe,2022,11.5775
+Saudi Arabia,2019,211.4675
+Saudi Arabia,2020,219.6525
+Saudi Arabia,2021,227.375
+Saudi Arabia,2022,233.48250000000002
+Senegal,2019,50.075
+Senegal,2020,55.16
+Senegal,2021,54.45
+Senegal,2022,56.2325
+Serbia and Montenegro,2019,
+Serbia and Montenegro,2020,
+Serbia and Montenegro,2021,
+Serbia and Montenegro,2022,
+Seychelles,2019,26.42
+Seychelles,2020,26.415
+Seychelles,2021,24.93
+Seychelles,2022,26.377499999999998
+Sierra Leone,2019,17.335
+Sierra Leone,2020,24.1325
+Sierra Leone,2021,16.7925
+Sierra Leone,2022,18.5675
+Singapore,2019,570.76
+Singapore,2020,571.09
+Singapore,2021,576.365
+Singapore,2022,571.0975
+Sint Maarten (Dutch part),2019,41.0575
+Sint Maarten (Dutch part),2020,38.7975
+Sint Maarten (Dutch part),2021,38.2125
+Sint Maarten (Dutch part),2022,32.045
+Slovenia,2019,71.1125
+Slovenia,2020,71.3725
+Slovenia,2021,68.42
+Slovenia,2022,73.9325
+Solomon Islands,2019,33.5375
+Solomon Islands,2020,30.16
+Solomon Islands,2021,29.985
+Solomon Islands,2022,28.4175
+Somalia,2019,27.7025
+Somalia,2020,31.1425
+Somalia,2021,32.1075
+Somalia,2022,33.8425
+South Africa,2019,115.12
+South Africa,2020,114.95
+South Africa,2021,112.42750000000001
+South Africa,2022,109.7925
+Spain,2019,366.5375
+Spain,2020,370.545
+Spain,2021,387.66999999999996
+Spain,2022,384.105
+Sri Lanka,2019,213.425
+Sri Lanka,2020,232.97
+Sri Lanka,2021,241.1325
+Sri Lanka,2022,237.1225
+Sudan,2019,22.975
+Sudan,2020,25.46
+Sudan,2021,21.195
+Sudan,2022,19.6625
+Sudan (...2011),2019,
+Sudan (...2011),2020,
+Sudan (...2011),2021,
+Sudan (...2011),2022,
+Suriname,2019,36.6475
+Suriname,2020,39.805
+Suriname,2021,39.3675
+Suriname,2022,38.8725
+Sweden,2019,117.66250000000001
+Sweden,2020,109.4425
+Sweden,2021,108.4575
+Sweden,2022,114.22
+Syrian Arab Republic,2019,31.9625
+Syrian Arab Republic,2020,30.439999999999998
+Syrian Arab Republic,2021,27.1625
+Syrian Arab Republic,2022,25.872500000000002
+Thailand,2019,221.71
+Thailand,2020,225.815
+Thailand,2021,238.9575
+Thailand,2022,252.0725
+Timor-Leste,2019,11.27
+Timor-Leste,2020,11.27
+Timor-Leste,2021,11.77
+Timor-Leste,2022,10.085
+Togo,2019,82.1075
+Togo,2020,83.97749999999999
+Togo,2021,89.905
+Togo,2022,92.3925
+Tonga,2019,24.6725
+Tonga,2020,24.012500000000003
+Tonga,2021,29.045
+Tonga,2022,27.16
+Trinidad and Tobago,2019,63.415
+Trinidad and Tobago,2020,62.305
+Trinidad and Tobago,2021,61.6925
+Trinidad and Tobago,2022,58.410000000000004
+Tunisia,2019,37.3
+Tunisia,2020,32.15
+Tunisia,2021,27.6325
+Tunisia,2022,26.6325
+Turkiye,2019,229.8525
+Turkiye,2020,227.45499999999998
+Turkiye,2021,231.4925
+Turkiye,2022,251.925
+Turks and Caicos Islands,2019,4.13
+Turks and Caicos Islands,2020,4.13
+Turks and Caicos Islands,2021,4.13
+Turks and Caicos Islands,2022,4.13
+Tuvalu,2019,5.05
+Tuvalu,2020,4.835
+Tuvalu,2021,4.37
+Tuvalu,2022,4.14
+Ukraine,2019,65.91499999999999
+Ukraine,2020,67.6275
+Ukraine,2021,72.8675
+Ukraine,2022,74.81
+United Arab Emirates,2019,278.505
+United Arab Emirates,2020,279.15999999999997
+United Arab Emirates,2021,269.61
+United Arab Emirates,2022,272.43
+United Kingdom,2019,398.63
+United Kingdom,2020,383.5675
+United Kingdom,2021,384.4375
+United Kingdom,2022,381.65749999999997
+United Republic of Tanzania,2019,54.665
+United Republic of Tanzania,2020,49.2825
+United Republic of Tanzania,2021,48.1325
+United Republic of Tanzania,2022,50.25
+United States,2019,480.9125
+United States,2020,487.2575
+United States,2021,517.33
+United States,2022,532.4175
+United States Virgin Islands,2019,22.1475
+United States Virgin Islands,2020,22.71
+United States Virgin Islands,2021,25.0475
+United States Virgin Islands,2022,19.122500000000002
+Uruguay,2019,84.095
+Uruguay,2020,85.175
+Uruguay,2021,86.8
+Uruguay,2022,92.6625
+Vanuatu,2019,22.4775
+Vanuatu,2020,23.77
+Vanuatu,2021,24.0275
+Vanuatu,2022,23.285
+Venezuela (Bolivarian Rep. of),2019,47.2775
+Venezuela (Bolivarian Rep. of),2020,42.785000000000004
+Venezuela (Bolivarian Rep. of),2021,31.375
+Venezuela (Bolivarian Rep. of),2022,26.87
+Viet Nam,2019,314.135
+Viet Nam,2020,330.07
+Viet Nam,2021,350.735
+Viet Nam,2022,382.51
+Wallis and Futuna Islands,2019,5.05
+Wallis and Futuna Islands,2020,4.989999999999999
+Wallis and Futuna Islands,2022,5.13
+Yemen,2019,17.575
+Yemen,2020,20.58
+Yemen,2021,18.03
+Yemen,2022,23.23

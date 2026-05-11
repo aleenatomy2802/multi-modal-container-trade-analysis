@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — raw files are large; re-download per README instructions
+data/raw/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# Claude Code internal settings
+.claude/
+
+# Old/superseded files
+dashboard/app1.py
+fix_notebook.py
+generate_notebooks.py
+milestone3_narrative_draft.md
+milestone2_supply_chain_eda.html
+project_explainer.html
+anaconda_projects/
+notebooks/anaconda_projects/
